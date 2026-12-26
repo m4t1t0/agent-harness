@@ -18,6 +18,7 @@ Pick the skills you want and the agents to install them on. Skills land in the p
 | [`daily-briefing`](.agents/skills/daily-briefing/SKILL.md) | Build the daily picture: calendar events plus every task, for "what's on my plate" questions. |
 | [`find-skills`](.agents/skills/find-skills/SKILL.md) | Discover and install agent skills from the open ecosystem. |
 | [`google-workspace-cli`](.agents/skills/google-workspace-cli/SKILL.md) | Work with Google Drive, Docs, Sheets, Slides, Gmail or Calendar through the `gws` CLI. |
+| [`git-commit`](.agents/skills/git-commit/SKILL.md) | Create a git commit following the team's Conventional Commit conventions. (From [CodelyTV/agent-harness](https://github.com/CodelyTV/agent-harness), MIT.) |
 | [`human-review`](.agents/skills/human-review/SKILL.md) | Open a file or page in the browser so a human can edit text and send comments back. |
 | [`ingest-book`](.agents/skills/ingest-book/SKILL.md) | Ingest a PDF book into a wiki library: convert, distill, cross-link, catalog, delete the PDF. |
 | [`memory-agent-md-sync`](.agents/skills/memory-agent-md-sync/SKILL.md) | Keep ancestor `AGENTS.md` navigation in sync when a markdown file under `memory/` changes. |
