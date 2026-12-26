@@ -1,0 +1,50 @@
+# Agent Harness
+
+Agent skills and slash commands so your coding agent works the way you expect. Skills follow the open [Agent Skills](https://agentskills.io) format: one folder with a `SKILL.md` per skill.
+
+## Install
+
+```bash
+npx skills@latest add m4t1t0/agent-harness
+```
+
+Pick the skills you want and the agents to install them on. Skills land in the project's `.agents/skills/` together with a committed `skills-lock.json`, and are discovered natively by OpenCode, Claude Code and any other agent that reads the universal `.agents/skills` location.
+
+## Skills
+
+| Skill | Use it when |
+|---|---|
+| [`agent-md-template`](.agents/skills/agent-md-template/SKILL.md) | Write or edit an `AGENTS.md` agent instruction file — keeps the instruction-file hierarchy coherent. |
+| [`daily-briefing`](.agents/skills/daily-briefing/SKILL.md) | Build the daily picture: calendar events plus every task, for "what's on my plate" questions. |
+| [`find-skills`](.agents/skills/find-skills/SKILL.md) | Discover and install agent skills from the open ecosystem. |
+| [`google-workspace-cli`](.agents/skills/google-workspace-cli/SKILL.md) | Work with Google Drive, Docs, Sheets, Slides, Gmail or Calendar through the `gws` CLI. |
+| [`human-review`](.agents/skills/human-review/SKILL.md) | Open a file or page in the browser so a human can edit text and send comments back. |
+| [`ingest-book`](.agents/skills/ingest-book/SKILL.md) | Ingest a PDF book into a wiki library: convert, distill, cross-link, catalog, delete the PDF. |
+| [`memory-agent-md-sync`](.agents/skills/memory-agent-md-sync/SKILL.md) | Keep ancestor `AGENTS.md` navigation in sync when a markdown file under `memory/` changes. |
+| [`modern-web-guidance`](.agents/skills/modern-web-guidance/SKILL.md) | Retrieve current web-platform best practices before writing UI, CSS or client-side JS. |
+| [`no-ai-slop`](.agents/skills/no-ai-slop/SKILL.md) | Edit drafts into sharper, more human writing, or detect AI-slop patterns. |
+| [`summarize`](.agents/skills/summarize/SKILL.md) | Summarize one book from a wiki library, or synthesize a topic across books with inline sources. |
+| [`task-management`](.agents/skills/task-management/SKILL.md) | Create or edit tasks anywhere, loading the right memory context first. |
+| [`wiki`](.agents/skills/wiki/SKILL.md) | Ingest sources into a wiki, query existing knowledge, or lint the knowledge base. |
+
+## Commands (OpenCode)
+
+Thin slash-command wrappers that invoke the matching skill. Install them into a project with:
+
+```bash
+./install-commands.sh                             # all commands into .opencode/commands/
+./install-commands.sh human-review ingest-book    # a subset
+./install-commands.sh -g                          # globally, into ~/.config/opencode/commands/
+```
+
+Not every skill needs a command. Add one only when you want a fixed, repeatable invocation with arguments.
+
+## Update
+
+When the skills here change, pull them into a project that installed them:
+
+```bash
+npx skills update
+```
+
+`npx skills check` shows pending updates and any local edits first. In a fresh clone of a project, `npx skills install` restores the skills from the committed `skills-lock.json`.
