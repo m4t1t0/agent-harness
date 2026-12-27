@@ -27,6 +27,7 @@ Pick the skills you want and the agents to install them on. Skills land in the p
 | [`human-review`](.agents/skills/human-review/SKILL.md) | Open a file or page in the browser so a human can edit text and send comments back. |
 | [`ingest-book`](.agents/skills/ingest-book/SKILL.md) | Ingest a PDF book into a wiki library: convert, distill, cross-link, catalog, delete the PDF. |
 | [`memory-agent-md-sync`](.agents/skills/memory-agent-md-sync/SKILL.md) | Keep ancestor `AGENTS.md` navigation in sync when a markdown file under `memory/` changes. |
+| [`skill-harness-policy`](.agents/skills/skill-harness-policy/SKILL.md) | Where new skills are created and how they reach projects: edit in agent-harness, install with `npx skills`, never edit installed copies. |
 | [`improve-codebase-architecture`](.agents/skills/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through the pick. (From [mattpocock/skills](https://github.com/mattpocock/skills); Mermaid `securityLevel` hardened per Snyk E004.) |
 | [`modern-web-guidance`](.agents/skills/modern-web-guidance/SKILL.md) | Retrieve current web-platform best practices before writing UI, CSS or client-side JS. |
 | [`no-ai-slop`](.agents/skills/no-ai-slop/SKILL.md) | Edit drafts into sharper, more human writing, or detect AI-slop patterns. |
