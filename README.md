@@ -15,7 +15,9 @@ Pick the skills you want and the agents to install them on. Skills land in the p
 | Skill | Use it when |
 |---|---|
 | [`agent-md-template`](.agents/skills/agent-md-template/SKILL.md) | Write or edit an `AGENTS.md` agent instruction file — keeps the instruction-file hierarchy coherent. |
+| [`adversarial-reviewer`](.agents/skills/adversarial-reviewer/SKILL.md) | Tough, critical pre-merge review of a diff through hostile reviewer personas, run by a different model than the one that built the code. (Original by ekreloff, MIT; adapted.) |
 | [`daily-briefing`](.agents/skills/daily-briefing/SKILL.md) | Build the daily picture: calendar events plus every task, for "what's on my plate" questions. |
+| [`deep-summary`](.agents/skills/deep-summary/SKILL.md) | Produce an in-depth study-summary PDF of an ingested book: thesis, key ideas, one page per chapter, extended evidence. |
 | [`find-skills`](.agents/skills/find-skills/SKILL.md) | Discover and install agent skills from the open ecosystem. |
 | [`google-workspace-cli`](.agents/skills/google-workspace-cli/SKILL.md) | Work with Google Drive, Docs, Sheets, Slides, Gmail or Calendar through the `gws` CLI. |
 | [`git-commit`](.agents/skills/git-commit/SKILL.md) | Create a git commit following the team's Conventional Commit conventions. (From [CodelyTV/agent-harness](https://github.com/CodelyTV/agent-harness), MIT.) |
@@ -50,3 +52,12 @@ npx skills update
 ```
 
 `npx skills check` shows pending updates and any local edits first. In a fresh clone of a project, `npx skills install` restores the skills from the committed `skills-lock.json`.
+
+## Recommended third-party skills
+
+These live in their own repos and update on their own schedule, so they are not vendored here. Install them directly where you need them:
+
+```bash
+npx skills@latest add mattpocock/skills       # Matt Pocock's engineering set: grilling, tdd, to-spec, implement, research, retro, code-review...
+npx skills@latest add codelytv/agent-harness  # Codely's harness: deterministify, create-rule, git-commit, create-pull-request, create-plan...
+```
