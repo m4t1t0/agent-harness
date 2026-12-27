@@ -15,7 +15,10 @@ Pick the skills you want and the agents to install them on. Skills land in the p
 | Skill | Use it when |
 |---|---|
 | [`agent-md-template`](.agents/skills/agent-md-template/SKILL.md) | Write or edit an `AGENTS.md` agent instruction file — keeps the instruction-file hierarchy coherent. |
+| [`acceptance-test-first`](.agents/skills/acceptance-test-first/SKILL.md) | Drive implementation with acceptance tests written before the code, gated on a contract test suite. |
 | [`adversarial-reviewer`](.agents/skills/adversarial-reviewer/SKILL.md) | Tough, critical pre-merge review of a diff through hostile reviewer personas, run by a different model than the one that built the code. (Original by ekreloff, MIT; adapted.) |
+| [`port-spike`](.agents/skills/port-spike/SKILL.md) | Promote validated wire-level code from a spike into real packages, with acceptance tests gating the port. |
+| [`wire-debug`](.agents/skills/wire-debug/SKILL.md) | Debug gRPC wire mismatches: capture raw HTTP/2 bytes through a TCP tap and byte-diff against a reference client. |
 | [`daily-briefing`](.agents/skills/daily-briefing/SKILL.md) | Build the daily picture: calendar events plus every task, for "what's on my plate" questions. |
 | [`deep-summary`](.agents/skills/deep-summary/SKILL.md) | Produce an in-depth study-summary PDF of an ingested book: thesis, key ideas, one page per chapter, extended evidence. |
 | [`find-skills`](.agents/skills/find-skills/SKILL.md) | Discover and install agent skills from the open ecosystem. |
