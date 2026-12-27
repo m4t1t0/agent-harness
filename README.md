@@ -30,15 +30,16 @@ Pick the skills you want and the agents to install them on. Skills land in the p
 
 ## Commands (OpenCode)
 
-Thin slash-command wrappers that invoke the matching skill. Install them into a project with:
+Thin slash-command wrappers that invoke the matching skill. Each wrapper declares the skill it wraps with `skill: <skill-id>` in its frontmatter, which is the mapping the installer uses.
 
 ```bash
 ./install-commands.sh                             # all commands into .opencode/commands/
-./install-commands.sh human-review ingest-book    # a subset
+./install-commands.sh human-review ingest-book    # a subset, by command name
+./install-commands.sh human-review git-commit     # by skill name; skills without a command are reported
 ./install-commands.sh -g                          # globally, into ~/.config/opencode/commands/
 ```
 
-Not every skill needs a command. Add one only when you want a fixed, repeatable invocation with arguments.
+Not every skill needs a command. Add one only when you want a fixed, repeatable invocation with arguments: create `.opencode/commands/<name>.md` with `skill: <skill-id>` in the frontmatter, and the installer picks it up automatically.
 
 ## Update
 

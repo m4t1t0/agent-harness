@@ -1,5 +1,6 @@
 ---
 name: human-review
+skill: human-review
 description: Open a file or local page in the browser for visual review (edits + comments sent back)
 ---
 

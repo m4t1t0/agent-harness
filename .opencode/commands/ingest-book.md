@@ -1,5 +1,6 @@
 ---
 name: ingest-book
+skill: ingest-book
 description: Ingest a PDF book into the library via the ingest-book skill
 ---
 
